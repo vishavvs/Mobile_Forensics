@@ -14,7 +14,7 @@ CargoForensics is a small tool. It looks inside Android app files (APK) and even
 
 * App name, package name, permissions, and file ID code.
 * Android version, screens, background jobs, and open or closed parts.
-* Code parts and which part calls another part.
+* Code blocks and which part calls another block .
 * Simple rules: `BD-001` (phone ID check) and `BD-002` (place check).
 * Sign check (`v1`, `v2`, `v3`) and ID card info (`v4` cannot be checked without its extra file).
 * Web links, IP numbers, and site names from the file.
