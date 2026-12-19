@@ -1,0 +1,7 @@
+timestamp,timezone,event_type,description,source_artifact
+2026-12-18T15:00:00+05:30,,application_activity,"Fictional demo app opened (SYNTHETIC / DEMONSTRATION DATA)",synthetic_usage.csv
+2026-12-18T09:10:00Z,,browser_activity,"Fictional demo page viewed at https://example.org/info (SYNTHETIC / DEMONSTRATION DATA)",synthetic_browser.csv
+2026-12-18T09:10:00Z,,browser_activity,"Fictional demo page viewed at https://example.org/info (SYNTHETIC / DEMONSTRATION DATA)",synthetic_browser.csv
+2026-12-18T14:50:00,+05:30,file_activity,"Fictional temp file written (SYNTHETIC / DEMONSTRATION DATA)",synthetic_files.csv
+,,location_event,"Fictional location fix missing timestamp (SYNTHETIC / DEMONSTRATION DATA)",synthetic_location.csv
+bad-date-value,,communication_event,"Fictional call log with invalid timestamp (SYNTHETIC / DEMONSTRATION DATA)",synthetic_calls.csv

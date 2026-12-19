@@ -1,0 +1,15 @@
+{
+  "signed_apk": "samples\\apks\\test_signed_cert_fixture.apk",
+  "duplicate_cert_apk": "samples\\apks\\test_duplicate_cert_fixture.apk",
+  "expected_common_name": "CargoForensics Test Signer",
+  "expected_organization": "CargoForensics Lab",
+  "expected_country": "IN",
+  "expected_serial_number": 5377052817867280385,
+  "expected_serial_number_hex": "4a9f210c8b7e1001",
+  "expected_valid_from": "2025-01-01T00:00:00+00:00",
+  "expected_valid_until": "2035-01-01T00:00:00+00:00",
+  "expected_sha256_fingerprint": "2fcaad36600207400417c04735e5301ba232b74b2d78dccd02e53157d065b4c9",
+  "expected_signature_algorithm": "sha256_rsa",
+  "expected_public_key_algorithm": "rsa",
+  "expected_public_key_bits": 2048
+}

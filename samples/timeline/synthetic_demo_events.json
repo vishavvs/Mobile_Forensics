@@ -1,0 +1,91 @@
+{
+  "data_classification": "SYNTHETIC / DEMONSTRATION DATA",
+  "disclaimer": "All records in this file are fictional demonstration entries created strictly to test timeline normalization. They were NOT extracted from a real mobile device.",
+  "events": [
+    {
+      "timestamp": "2026-12-18T18:10:00+09:00",
+      "event_type": "location_event",
+      "description": "Fictional location checkpoint logged near neutral demo coordinates (synthetic)",
+      "source_artifact": "synthetic_location_cache.json"
+    },
+    {
+      "timestamp": "2026-12-18T14:00:00+05:30",
+      "event_type": "application_activity",
+      "description": "Fictional demo app com.example.fictionalapp installed (synthetic)",
+      "source_artifact": "synthetic_package_events.json"
+    },
+    {
+      "timestamp": null,
+      "event_type": "file_activity",
+      "description": "Fictional cached thumbnail metadata missing timestamp (synthetic)",
+      "source_artifact": "synthetic_file_index.json"
+    },
+    {
+      "timestamp": "2026-12-18T09:20:00Z",
+      "event_type": "file_activity",
+      "description": "Fictional temp note read in app cache directory (synthetic)",
+      "source_artifact": "synthetic_file_index.json"
+    },
+    {
+      "timestamp": "2026-12-18T14:30:00+05:30",
+      "event_type": "communication_event",
+      "description": "Fictional SMS received from +1-555-0101 (synthetic demo text)",
+      "source_artifact": "synthetic_sms_log.csv"
+    },
+    {
+      "timestamp": "2026-12-18T03:50:00-05:00",
+      "event_type": "browser_activity",
+      "description": "Fictional browser visit to https://example.org/docs (synthetic)",
+      "source_artifact": "synthetic_browser_history.json"
+    },
+    {
+      "timestamp": "not-a-valid-timestamp",
+      "event_type": "communication_event",
+      "description": "Fictional call record with corrupted timestamp value (synthetic)",
+      "source_artifact": "synthetic_call_log.csv"
+    },
+    {
+      "timestamp": "2026-12-18T14:45:00",
+      "timezone": "+05:30",
+      "event_type": "file_activity",
+      "description": "Fictional export file demo_report.tmp created (synthetic)",
+      "source_artifact": "synthetic_file_index.json"
+    },
+    {
+      "timestamp": "2026-12-18T08:45:00Z",
+      "event_type": "application_activity",
+      "description": "Fictional demo app com.example.fictionalapp launched (synthetic)",
+      "source_artifact": "synthetic_usage_stats.json"
+    },
+    {
+      "timestamp": "2026-12-18T09:00:00Z",
+      "event_type": "communication_event",
+      "description": "Fictional SMS received from +1-555-0101 (synthetic demo text)",
+      "source_artifact": "synthetic_sms_log.csv"
+    },
+    {
+      "timestamp": "2026-12-18T09:02:00Z",
+      "event_type": "communication_event",
+      "description": "Fictional SMS received from +1-555-0101 (synthetic demo text)",
+      "source_artifact": "synthetic_sms_log.csv"
+    },
+    {
+      "timestamp": "",
+      "event_type": "location_event",
+      "description": "Fictional network-location record with blank timestamp (synthetic)",
+      "source_artifact": "synthetic_location_cache.json"
+    },
+    {
+      "timestamp": "2026-12-18 15:30:00",
+      "event_type": "application_activity",
+      "description": "Fictional background sync entry missing timezone offset (synthetic)",
+      "source_artifact": "synthetic_usage_stats.json"
+    },
+    {
+      "timestamp": "2026-12-18T09:25:00Z",
+      "event_type": "browser_activity",
+      "description": "Fictional download initiated from https://example.org/sample.bin (synthetic)",
+      "source_artifact": "synthetic_browser_history.json"
+    }
+  ]
+}
