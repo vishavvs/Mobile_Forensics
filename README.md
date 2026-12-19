@@ -1,4 +1,4 @@
-# CargoForensics — Phone File & App Check 😊
+# CargoForensics — Phone File & App Check 
 
 **HACKDEFEND '26 — Task 2 (PS2)**
 
